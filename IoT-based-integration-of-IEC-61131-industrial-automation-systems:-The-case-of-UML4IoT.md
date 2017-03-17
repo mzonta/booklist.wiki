@@ -4,9 +4,11 @@ Published in: Industrial Electronics (ISIE), 2016 IEEE 25th International Sympos
 
 ## Authors
 Foivos Christoulakis
+
 Electrical and Computer Engineering, University of Patras, Greece
 
 Kleanthis Thramboulidis
+
 Electrical and Computer Engineering, University of Patras, Greece
 
 ## Abstract
