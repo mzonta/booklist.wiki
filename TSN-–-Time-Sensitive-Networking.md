@@ -1,6 +1,7 @@
 # White Paper: TSN – Time Sensitive Networking
+http://info.belden.com/iit/tsn-time-sensitive-networking-bc-lp
 
-BELDEN White Papers http://www.belden.com/resourcecenter/documents/white-papers.cfm
+From BELDEN White Papers http://www.belden.com/resourcecenter/documents/white-papers.cfm
 
 
 This white paper explains:
