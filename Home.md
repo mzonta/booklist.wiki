@@ -2,6 +2,12 @@
 
 [B] book
 
+## 2015
+
+* [B] [Learning Image Processing with OpenCV][lip-OCV]
+
+[lip-OCV]: https://github.com/mzonta/booklist/wiki/Learning-Image-Processing-with-OpenCV
+
 ## 2016
 
 * [B] [Distributed Control Applications: Guidelines, Design Patterns, and Application Examples with the IEC 61499][dca]
