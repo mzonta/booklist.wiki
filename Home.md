@@ -4,6 +4,10 @@
 
 ## 2015
 
+* [B] [Pratical Python and OpenCV: An Introductory, Example Driven Guide to Image Processing and Computer Vision][Py-OCV]
+
+[Py-OCV]: https://github.com/mzonta/booklist/wiki/Pratical-Python-and-OpenCV:-An-Introductory,-Example-Driven-Guide-to-Image-Processing-and-Computer-Vision
+
 * [B] [OpenCV Computer Vision Application Programming Cookbook][OCV-app-cb]
 
 [OCV-app-cb]: https://github.com/mzonta/booklist/wiki/OpenCV-Computer-Vision-Application-Programming-Cookbook
