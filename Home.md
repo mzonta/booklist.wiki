@@ -12,6 +12,10 @@
 
 [lip-OCV]: https://github.com/mzonta/booklist/wiki/Learning-Image-Processing-with-OpenCV
 
+* [B] [Qt 5 Blueprints][qt5-bp]
+
+[qt5-bp]: https://github.com/mzonta/booklist/wiki/Qt-5-Blueprints
+
 ## 2016
 
 * [B] [Distributed Control Applications: Guidelines, Design Patterns, and Application Examples with the IEC 61499][dca]
