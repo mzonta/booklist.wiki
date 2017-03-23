@@ -4,6 +4,10 @@
 
 ## 2015
 
+* [B] [OpenCV Computer Vision Application Programming Cookbook][OCV-app-cb]
+
+[OCV-app-cb]: https://github.com/mzonta/booklist/wiki/OpenCV-Computer-Vision-Application-Programming-Cookbook
+
 * [B] [Learning Image Processing with OpenCV][lip-OCV]
 
 [lip-OCV]: https://github.com/mzonta/booklist/wiki/Learning-Image-Processing-with-OpenCV
