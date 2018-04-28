@@ -41,3 +41,7 @@
 * [A] [TSN – Time Sensitive Networking][tsn-belden]
 
 [tsn-belden]: https://github.com/mzonta/booklist/wiki/TSN-%E2%80%93-Time-Sensitive-Networking
+
+## 2017
+
+* [B] [Industrial Cloud-Based Cyber-Physical Systems: The IMC-AESOP Approach][cbCPS]
