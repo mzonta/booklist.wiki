@@ -45,3 +45,5 @@
 ## 2017
 
 * [B] [Industrial Cloud-Based Cyber-Physical Systems: The IMC-AESOP Approach][cbCPS]
+
+[cbCPS]: https://github.com/mzonta/booklist/wiki/Industrial-Cloud-Based-Cyber-Physical-Systems:-The-IMC-AESOP-Approach
